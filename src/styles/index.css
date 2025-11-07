@@ -9,3 +9,57 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+.traffic-container {
+    display:flex; 
+    align-items: center;
+    flex-direction: column;
+}
+.traffic-stick {
+    background-color: black;
+    width: 10px;
+    height: 100px;
+    margin: bottom -10px;
+    position: relative;
+}
+.traffic-light {
+    padding: 10px;
+    display: inline-block;
+    background-color: black;
+    border-radius: 8%;
+}
+.light {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.red {
+     background-color: red;
+     margin-bottom: 7px;
+}
+.yellow {
+     background-color: yellow;
+}
+.green {
+     background-color: green;
+     margin-top: 7px;
+}
+.glow.red {
+    box-shadow: 0px 0px 9px 4px red;
+}
+.glow.yellow {
+    box-shadow: 0px 0px 9px 4px yellow;
+}
+.glow.green {
+    box-shadow: 0px 0px 9px 4px green;
+}
+.buttonColor{
+    width: 100px;
+    height: 50px;
+    margin-top: 20px;
+    border-color: blueviolet;
+    color:rgb(236, 244, 244);
+    background-color: rgba(170, 84, 180, 0.95);
+}
+
+
+
